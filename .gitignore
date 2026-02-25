@@ -1,0 +1,27 @@
+# venv
+venv/
+.venv/
+
+# env secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+
+# chroma / data (do NOT commit runtime DB)
+data/vector_db/*
+data/metadata/*
+!data/vector_db/.gitkeep
+!data/metadata/.gitkeep
+
+# results (optional)
+results/*.json
+results/*.csv
+
+# streamlit cache
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
